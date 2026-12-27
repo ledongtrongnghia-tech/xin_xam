@@ -1,0 +1,154 @@
+:root{--g:#f2c66d;--p:#fbeecb;--r:#8e2318;color-scheme:dark}
+*{box-sizing:border-box}html,body{margin:0;min-height:100%}
+body{background:radial-gradient(circle at 50% 30%,#5a2416,#1d0b0c 75%) #1d0b0c;color:var(--p);font:16px/1.6 "Noto Serif",serif;text-align:center;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+main{max-width:520px;margin:auto;padding:56px 16px 24px}h1,h2{color:var(--g);margin:.2em 0;line-height:1.3}
+nav{position:absolute;right:8px;top:calc(8px + env(safe-area-inset-top));display:flex;gap:6px}
+button{font:inherit;cursor:pointer;border:1px solid var(--g);border-radius:6px;background:var(--r);color:var(--p);padding:8px 18px;margin:4px}
+nav button{background:none;font-size:13px;padding:4px 10px}button:disabled{opacity:.45}button[aria-pressed=true]{background:var(--g);color:#2a0d08}
+:focus-visible{outline:3px solid #fff}svg{width:100%;max-height:46vh;display:block}
+input{font:inherit;width:100%;padding:10px;border-radius:6px;border:1px solid var(--g);background:#fff8e6;color:#311}
+.halo{animation:glow 4s ease-in-out infinite alternate}@keyframes glow{from{opacity:.35}to{opacity:.85}}
+.smoke{fill:none;stroke:#eee;stroke-width:3;stroke-linecap:round;opacity:0;animation:smoke 4s ease-out infinite}
+@keyframes smoke{20%{opacity:.45}to{opacity:0;transform:translateY(-45px)}}
+.bow{animation:bow .9s ease}@keyframes bow{45%{transform:perspective(500px) rotateX(28deg) translateY(30px)}}
+.shake #tube{animation:sh .18s linear infinite;transform-origin:180px 270px}@keyframes sh{25%{transform:rotate(-13deg)}75%{transform:rotate(13deg)}}
+#stick{opacity:0}.drop #stick{opacity:1;animation:drop .8s ease-in}@keyframes drop{from{transform:translate(-40px,-120px)}}
+.card{background:var(--p);color:#3a150d;border:6px double var(--r);border-radius:8px;padding:16px;text-align:left}.card h2{color:var(--r);text-align:center}
+#door{cursor:pointer}
+@media(prefers-reduced-motion:reduce){.smoke,.halo{animation:none}}
+.pic{display:block;margin:0 auto;-webkit-mask:radial-gradient(ellipse farthest-side,#000 75%,transparent 100%);mask:radial-gradient(ellipse farthest-side,#000 75%,transparent 100%)}
+.temple{width:100%;-webkit-mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.buddha{width:min(100%,46vh)}.hall .urn{width:150px;height:181px;max-height:none;margin:-70px auto 0;position:relative}
+/* Chánh điện */
+body.in{background:#3a1c0e;text-shadow:0 1px 3px #000,0 0 8px #000}
+body.in::before,body.in::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none}
+body.in::before{z-index:-2;background:url("assets/nen-chanh-dien.webp") center/cover no-repeat}
+body.in::after{background:radial-gradient(ellipse at 50% 42%,#ffdc9030 0,transparent 35%,#2a100588 100%),linear-gradient(transparent 55%,#2a1005cc 85%)}
+body.in nav button{background:#3a1c0ecc;color:#fbeecb}
+body.in input,body.in .card,body.in .card *{text-shadow:none}
+.hall{position:relative;height:clamp(300px,58vh,600px)}
+.hall::before{content:"";position:absolute;left:50%;top:0;width:min(100%,42vh);aspect-ratio:1;transform:translateX(-50%);border-radius:50%;background:radial-gradient(#fff2b8cc,#ffd47055 45%,transparent 70%);animation:glow 4s ease-in-out infinite alternate}
+.hall::after{content:"";position:absolute;left:50%;bottom:8%;width:min(80%,40vh);height:8%;transform:translateX(-50%);border-radius:50%;background:radial-gradient(closest-side,#3a1505aa,transparent)}
+.hall .buddha{position:absolute;z-index:1;left:0;width:100%;height:93%;bottom:7%;object-fit:contain;object-position:bottom;filter:drop-shadow(0 8px 6px #3a150555)}
+.hall .urn{position:absolute;z-index:2;left:50%;bottom:0;transform:translateX(-50%);width:auto;height:30%;margin:0;aspect-ratio:120/145;filter:drop-shadow(0 6px 5px #3a150577)}
+/* Chùa màn khởi đầu: giữ đúng tỷ lệ 1622x1124 */
+.temple{display:block;width:min(calc(100vw - 24px),760px,max(340px,80vh));height:auto;margin:4px 0 8px 50%;transform:translateX(-50%);filter:drop-shadow(0 0 28px #ffc76a55) drop-shadow(0 14px 12px #0007)}
+/* Màn đầu: nền sáng ấm, viền mềm, chùa bồng bềnh */
+body:not(.in){background:radial-gradient(ellipse 85% 55% at 50% 52%,#fffdf4 0,#fff2d2 40%,#f8dfb4 72%,#efcb9a 100%) fixed #f3d6a8;color:#4a2112;color-scheme:light}
+body:not(.in) h1,body:not(.in) h2{color:#8e2318}
+body:not(.in) nav button{color:#5a1c10;background:#fff8e8aa;border-color:#b98a2e}
+body:not(.in) main{position:relative;z-index:0}
+.temple{position:relative;filter:none;-webkit-mask:radial-gradient(ellipse 72% 74% at 50% 48%,#000 80%,transparent 100%);mask:radial-gradient(ellipse 72% 74% at 50% 48%,#000 80%,transparent 100%);animation:float 6s ease-in-out infinite}
+@keyframes float{50%{translate:0 -8px}}
+body:not(.in) #app::before{content:"";position:absolute;z-index:-1;left:0;right:0;top:22%;height:60%;background:radial-gradient(closest-side,#ffd579aa,#ffe7ae55 60%,transparent);animation:glow 5s ease-in-out infinite alternate;pointer-events:none}
+@media(prefers-reduced-motion:reduce){.temple,body:not(.in) #app::before{animation:none}}
+/* Chuyển động idle của tượng */
+.hall .fx{position:absolute;left:0;width:100%;height:93%;bottom:7%;max-height:none;overflow:visible;pointer-events:none}
+.hall .aura{z-index:0}.hall .front{z-index:1}
+.hall .buddha,.hall .fx{animation:breathe 5s ease-in-out infinite}
+@keyframes breathe{50%{translate:0 -3px}}
+.spin{transform-origin:218px 162px;animation:spin 90s linear infinite,glow 6s ease-in-out infinite alternate}
+@keyframes spin{to{transform:rotate(360deg)}}
+.silk{animation:drift 8s ease-in-out infinite}
+@keyframes drift{50%{transform:translate(5px,-9px);opacity:.6}}
+.mote{opacity:0;animation:mote 9s ease-in-out infinite}
+@keyframes mote{30%,60%{opacity:.8}to{opacity:0;transform:translate(6px,-40px)}}
+@media(prefers-reduced-motion:reduce){.hall .buddha,.hall .fx,.spin,.silk,.mote{animation:none}}
+/* 4 gian thờ */
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:4px}.tabs button{margin:0;padding:6px 2px;font-size:13px;line-height:1.3;background:var(--c)}
+.tabs button[aria-selected=true]{outline:3px solid var(--g);font-weight:bold}
+#niche{width:min(78%,300px);margin:0 auto;border-radius:999px 999px 14px 14px;border:5px solid var(--c);outline:2px solid var(--g);background:radial-gradient(circle at 50% 35%,#fff,var(--bg));overflow:hidden;padding:14px 4px 0;transition:box-shadow 1s}
+#niche img{display:block;width:100%;mix-blend-mode:multiply;animation:breathe 5s ease-in-out infinite}
+#niche.pulse,#niche.bless{box-shadow:0 0 45px 14px #ffd86b}
+#niche.bless img{animation:nod 1.6s ease 2}@keyframes nod{30%{transform:translateY(7px) scale(1.04);filter:brightness(1.08)}60%{transform:translateY(-2px)}}
+#altar{margin:-22px auto 0;position:relative;max-width:360px;overflow:visible}
+#sticks{opacity:0;transform:translate(95px,-25px) rotate(0);transition:transform 1s ease,opacity .5s}
+#sticks.draw{opacity:1;transform:translate(65px,-35px)}#sticks.set{transform:none}
+#sticks .tip{opacity:0;transition:opacity .5s}#sticks.lit .tip{opacity:1}
+#act{min-height:56px}textarea{display:block;width:100%;font:inherit;padding:10px;border-radius:6px;border:1px solid var(--g);background:#fff8e6;color:#311;text-shadow:none}
+.spark{position:absolute;left:0;top:0;width:8px;height:8px;border-radius:50%;background:#fff6b0;box-shadow:0 0 10px 4px #ffc93c;pointer-events:none;z-index:9;opacity:0}
+@media(prefers-reduced-motion:reduce){#niche img,#niche.bless img{animation:none}}
+nav{z-index:5}
+/* Tượng gian thờ: không khung, chuyển động idle */
+#niche{position:relative;isolation:isolate;border:0;outline:0;border-radius:0;background:none;box-shadow:none;overflow:visible;padding:0;width:min(84%,340px,40vh)}
+#niche.pulse,#niche.bless{box-shadow:none}
+#niche::before{content:"";position:absolute;z-index:-1;inset:-6% -18% 25%;border-radius:50%;background:radial-gradient(closest-side,#fff0b8cc,#ffd47066 55%,transparent);opacity:.65;transition:opacity 1s,transform 1s}
+#niche.pulse::before,#niche.bless::before{opacity:1;transform:scale(1.15)}
+#niche img{mix-blend-mode:normal;position:relative;filter:drop-shadow(0 8px 7px #3a150566)}
+#niche .gfx{position:absolute;inset:0;width:100%;height:100%;max-height:none;overflow:visible;pointer-events:none;animation:breathe 5s ease-in-out infinite}
+.gspin{animation:spin 90s linear infinite}
+@media(prefers-reduced-motion:reduce){#niche .gfx,.gspin{animation:none}}
+/* Thanh 4 tab */
+#bar{position:fixed;left:0;right:0;bottom:0;z-index:8;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;padding:6px 6px calc(6px + env(safe-area-inset-bottom));max-width:620px;margin:auto;background:linear-gradient(#6d1a10,#3d0d08);border-top:2px solid #f2c66d;border-radius:14px 14px 0 0;text-shadow:none}
+#bar button{margin:0;padding:6px 2px;background:none;border:1px solid #f2c66d55;color:#fbeecb;line-height:1.25;border-radius:9px;transition:background .3s,color .3s}
+#bar b{display:block;font-size:13px}#bar small{display:block;font-size:11px;opacity:.85}
+#bar button[aria-selected=true]{background:linear-gradient(#ffe3a0,#e8b14c);color:#5a1208;border-color:#fff3cf;box-shadow:0 0 12px #ffcf6a99}
+main{padding-bottom:96px}
+/* Tab ở mép trên */
+#bar{top:0;bottom:auto;border-top:0;border-bottom:2px solid #f2c66d;border-radius:0 0 14px 14px;padding:calc(5px + env(safe-area-inset-top)) 6px 5px}
+nav{top:calc(60px + env(safe-area-inset-top))}
+main{padding-top:104px;padding-bottom:24px}
+/* Gian thờ: khóa trong một khung màn hình */
+html:has(body.shrine),body.shrine{height:100dvh;min-height:0;overflow:hidden;padding:0}
+body.shrine main{height:100dvh;display:flex;flex-direction:column;padding:calc(58px + env(safe-area-inset-top)) 10px calc(8px + env(safe-area-inset-bottom));overflow:hidden}
+body.shrine nav{right:6px;flex-direction:column;gap:2px;top:calc(60px + env(safe-area-inset-top))}
+body.shrine nav button{font-size:11px;padding:0 8px;margin:0}
+body.shrine header{display:flex;align-items:center;gap:8px;min-height:48px;text-align:left;padding-right:118px}
+body.shrine header p{margin:0;font-size:13px;line-height:1.35}
+body.shrine header button{margin:0;padding:4px 8px;font-size:12px;white-space:nowrap}
+.stage{flex:1;min-height:0;display:flex;align-items:center;justify-content:center}
+.stage #niche{height:min(100%,42dvh);width:auto;max-width:100%;aspect-ratio:280/425;margin:0}
+.stage #niche img{width:100%;height:100%;object-fit:contain}
+body.shrine #altar{flex:none;height:clamp(64px,15dvh,130px);width:100%;max-height:none;margin:0 auto}
+#status{flex:none;margin:2px 0;min-height:22px;font-size:13px;line-height:1.6}
+.actions{flex:none;display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.actions button{margin:0;padding:9px 2px;font-size:14px}
+#drawer{position:fixed;z-index:7;left:8px;right:8px;bottom:calc(58px + env(safe-area-inset-bottom));max-width:504px;max-height:60dvh;overflow:auto;margin:auto;padding:10px;border:1px solid #f2c66d;border-radius:12px;background:#3d140bf2}
+#drawer[hidden]{display:none}#drawer textarea{resize:none;margin:4px 0}#drawer p{margin:4px 0}#drawer button{margin:2px}
+#close{float:right;padding:0 8px}
+/* 5 tab trên một hàng */
+#bar{gap:3px;padding-left:4px;padding-right:4px}
+#bar button{padding:6px 0;min-width:0;white-space:nowrap}
+#bar b{font-size:clamp(10px,3.1vw,13px)}#bar small{font-size:clamp(9px,2.7vw,11px)}
+/* Chánh điện Quan Âm: khóa trong một khung màn hình */
+html:has(body.altar),body.altar{height:100dvh;min-height:0;overflow:hidden;padding:0}
+body.altar main{height:100dvh;overflow:hidden;display:flex;flex-direction:column;gap:8px;padding:calc(94px + env(safe-area-inset-top)) 10px calc(14px + env(safe-area-inset-bottom))}
+body.altar main>*{flex:none}
+body.altar .hall{height:36dvh;min-height:0;width:100%}
+body.altar h2{margin:0;font-size:clamp(17px,5vw,22px)}
+body.altar p{margin:0}
+body.altar main>button{margin:0 auto;padding:8px 22px}
+body.altar .topics{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}
+body.altar .topics button{margin:0;padding:6px 0;min-width:0;white-space:nowrap;font-size:clamp(10px,3.1vw,14px)}
+body.altar input{height:40px;padding:0 10px}
+/* Cúng Lễ */
+.sub{flex:none;display:flex;justify-content:center;gap:4px}.sub button{margin:0;padding:2px 16px;font-size:13px;border-radius:99px;background:#3d140bcc}
+.sub button[aria-selected=true]{background:linear-gradient(#ffe3a0,#e8b14c);color:#5a1208}
+#lebo{--s:clamp(64px,14dvh,120px);position:relative;flex:none;display:flex;align-items:flex-end;justify-content:center;gap:clamp(8px,4vw,32px);padding-bottom:12px}
+#lebo::after{content:"";position:absolute;left:2%;right:2%;bottom:0;height:12px;border:2px solid #f2c66d;border-radius:4px;background:linear-gradient(#a14a20,#5c230f);box-shadow:0 4px 8px #0007}
+body.shrine #lebo #altar{height:var(--s);width:calc(var(--s)*.98);margin:0;overflow:visible}
+#lebo .le{display:none;width:auto;position:relative;z-index:1;filter:sepia(.12) drop-shadow(0 0 6px #ffd98a66) drop-shadow(0 3px 3px #2a100588)}
+#lebo.on .le{display:block;animation:leIn .5s ease-out}
+#lebo .fruit{height:calc(var(--s)*.77)}#lebo .vase{height:calc(var(--s)*1.35)}
+#lebo.on #altar>g[transform]{display:none}
+@keyframes leIn{from{opacity:0;translate:0 10px}}
+/* Lễ vật lớn: lư hương ở đúng tâm */
+#lebo{--s:min(14dvh,22vw,120px);display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:end;column-gap:4px;width:100%;max-width:600px;margin:0 auto}
+#lebo>*{grid-row:1}#lebo #altar{grid-column:2}
+#lebo .le{justify-self:center;max-width:100%;object-fit:contain;object-position:bottom}
+#lebo .fruit{grid-column:1;height:min(20dvh,35vw)}
+#lebo .vase{grid-column:3;height:min(29dvh,70vw)}
+body.shrine .stage:has(+#lebo.on){padding-bottom:4dvh}
+.stage{container-type:size}.stage #niche{height:min(100cqh,42dvh)}
+.sub{position:relative;z-index:3}
+/* Lư hương đồng chạm rồng */
+.censer{filter:sepia(.1) drop-shadow(0 0 3px #ffd98a88) drop-shadow(0 2px 2px #2a1005aa)}
+#lebo{--s:min(17dvh,27vw,140px)}
+body.shrine #lebo #altar{width:calc(var(--s)*.893)}
+.hall .urn{height:40%}.hall .urn path[stroke="#c98b3a"]{stroke:#8a2f12}
+.hall .urn circle{animation:none;opacity:1;r:5px;filter:drop-shadow(0 0 4px #ff7a1c)}
+.hall .urn{overflow:visible}
+/* 6 tab: một hàng, cuộn ngang ẩn thanh cuộn khi hẹp */
+#bar{display:flex;overflow-x:auto;scrollbar-width:none;overscroll-behavior-x:contain}#bar::-webkit-scrollbar{display:none}
+#bar button{flex:1 0 auto;padding:6px 7px}
+.sub #swap{background:none;border-style:dashed}.sub #swap[hidden]{display:none}
