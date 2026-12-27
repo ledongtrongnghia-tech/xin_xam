@@ -1,0 +1,3302 @@
+[
+ {
+  "so": 1,
+  "capDo": "Thượng",
+  "ten": "Chung Ly thành đạo",
+  "tho": [
+   "Xuân lai hoa nở khắp vườn xuân,",
+   "Gió thuận buồm xuôi vượt hải tần,",
+   "Chí cả thành công danh rạng rỡ,",
+   "Đôi tay mở rộng đón hồng ân."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Thời tới cực mạnh, mở cửa là thắng.",
+   "nhan": "Giữ thế",
+   "loiDan": "Chốt việc nhanh, đừng chần chừ."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Đề xuất ngay, được duyệt."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Ngỏ lời được."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Chốt nhanh khoản chín muồi."
+   },
+   "Học hành": {
+    "nhanDinh": "Đề đã ôn đúng, nộp bài tự tin."
+   }
+  }
+ },
+ {
+  "so": 2,
+  "capDo": "Hạ",
+  "ten": "Tô Tần thi hỏng",
+  "tho": [
+   "Trời chưa cho gió cánh buồm chùng,",
+   "Cố sức trèo cao dễ lạc rừng,",
+   "Đợi lúc mây tan trăng sáng tỏ,",
+   "Chớ đem thân ngọc va đá cứng."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Chưa tới thời, càng gồng càng hao.",
+   "nhan": "Tránh",
+   "loiDan": "Nhảy việc, tranh hơn thua; nằm im tích lực."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Chưa nhảy việc."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Đừng hơn thua với người thương."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Ngừng đổ thêm vốn."
+   },
+   "Học hành": {
+    "nhanDinh": "Lực học có, điểm chưa tới; ôn lại nền."
+   }
+  }
+ },
+ {
+  "so": 3,
+  "capDo": "Hạ",
+  "ten": "Đổng Vĩnh bán thân",
+  "tho": [
+   "Thân gửi phong trần dạ xót xa,",
+   "Bạc tiền hao hụt nghĩa phai nhòa,",
+   "Lòng ngay nhưng thế còn eo hẹp,",
+   "Cẩn trọng lời ngon kẻ dối ta."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Kẹt cả tình lẫn tiền, làm ơn dễ mắc oán.",
+   "nhan": "Phòng",
+   "loiDan": "Kẻ nhờ vả tiền bạc hoặc hứa suông; cắt bớt gánh không phải của mình."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Làm ơn ở chỗ làm coi chừng bị trách."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Tiền làm sứt tình."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Không cho vay theo lời hứa."
+   },
+   "Học hành": {
+    "nhanDinh": "Đừng gánh bài hộ người khác."
+   }
+  }
+ },
+ {
+  "so": 4,
+  "capDo": "Thượng",
+  "ten": "Ngọc Liên hội thập bằng",
+  "tho": [
+   "Mây tan lộ rõ ánh gương soi,",
+   "Bạn cũ sum vầy rạng nụ cười,",
+   "Chuyện cũ từng dang nay nối lại,",
+   "Một niềm tin giữ phúc đơm chồi."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Gương vỡ lại lành, mối/việc cũ quay lại đẹp hơn.",
+   "nhan": "Giữ thế",
+   "loiDan": "Mở lòng đón nhận, dứt khoát bỏ hận cũ."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Việc dở dang chốt được."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Người cũ quay lại, bỏ hận mới bền."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Khoản cũ có cửa thu về."
+   },
+   "Học hành": {
+    "nhanDinh": "Môn từng bỏ, học lại sẽ khá."
+   }
+  }
+ },
+ {
+  "so": 5,
+  "capDo": "Trung",
+  "ten": "Lưu Thần gặp tiên",
+  "tho": [
+   "Gặp suối nguồn trong chớ vội mừng,",
+   "Đào sâu mới thấy ngọc trong rừng,",
+   "Ngồi chờ lộc rớt tay không có,",
+   "Vất vả đôi phần mới tỏ chung."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Có cơ hội nhưng phải tự tay đào mới ra.",
+   "nhan": "Chốt",
+   "loiDan": "Làm đều tay, tránh đường tắt."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Có cơ hội, phải tự làm ra kết quả."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Gặp được người hay, còn phải vun."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Không tin mối lời tắt."
+   },
+   "Học hành": {
+    "nhanDinh": "Tự đào sâu, đừng chép."
+   }
+  }
+ },
+ {
+  "so": 6,
+  "capDo": "Trung",
+  "ten": "Nhân Quý gặp chủ",
+  "tho": [
+   "Chim yếu nương cành đợi gió lên,",
+   "Thân chưa đủ cánh chớ tranh tiên,",
+   "Kính người đi trước tròn cung bậc,",
+   "Một bước nhún mình vạn bước bền."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Phải mượn lực người trên mới bật được.",
+   "nhan": "Phòng",
+   "loiDan": "Cái tôi nóng nảy làm mất lòng cấp trên/người dẫn dắt."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Nhún cấp trên, mượn lực."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Bớt cái tôi."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Theo người giỏi, chưa tự làm lớn."
+   },
+   "Học hành": {
+    "nhanDinh": "Xin thầy cô kèm."
+   }
+  }
+ },
+ {
+  "so": 7,
+  "capDo": "Hạ",
+  "ten": "Tô Nương tẩu nạn",
+  "tho": [
+   "Đêm tối đường trơn vó ngựa chồn,",
+   "Đi xa e vướng lưới oan hồn,",
+   "Thu mình giữ vẹn thân vô sự,",
+   "Chớ để người lôi xuống vũng bùn."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Bôn ba bất lợi, đi xa/đổi chỗ dễ vướng họa.",
+   "nhan": "Tránh",
+   "loiDan": "Ký kết, mở rộng gấp; phòng kẻ kéo vào nợ nần/pháp lý."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Hoãn đổi chỗ, hoãn mở rộng."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Đi xa dễ sinh chuyện."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Tránh nợ và giấy tờ lạ."
+   },
+   "Học hành": {
+    "nhanDinh": "Chưa nên chuyển trường gấp."
+   }
+  }
+ },
+ {
+  "so": 8,
+  "capDo": "Thượng",
+  "ten": "Bùi Độ trả đai",
+  "tho": [
+   "Giữ vẹn tâm lành chẳng ngại sương,",
+   "Trả xong nợ cũ phúc miên trường,",
+   "Cây tùng đứng vững qua giông tố,",
+   "Tự khắc danh thơm rạng bốn phương."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Nền vững, làm đúng lương tâm thì lộc tự về.",
+   "nhan": "Giữ thế",
+   "loiDan": "Giữ chữ tín, đừng tham lợi nhỏ."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Uy tín đưa bạn lên."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Giữ lời thì bền."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Lộc ngay mới giữ được."
+   },
+   "Học hành": {
+    "nhanDinh": "Thi thật, điểm thật, đỗ cao."
+   }
+  }
+ },
+ {
+  "so": 9,
+  "capDo": "Thượng",
+  "ten": "Khổng Minh điểm tướng",
+  "tho": [
+   "Cờ bay gió lộng rõ phân minh,",
+   "Trận thế bày ra chẳng lụy tình,",
+   "Ánh sáng soi đường không góc khuất,",
+   "Thẳng tay hành sự ắt an bình."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Mọi thứ sáng tỏ, minh bạch là thắng.",
+   "nhan": "Giữ thế",
+   "loiDan": "Làm thẳng, tránh đi đêm."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Làm công khai là thắng."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Nói thẳng lòng mình."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Sổ sách minh bạch."
+   },
+   "Học hành": {
+    "nhanDinh": "Không có vùng mù: hỏi là rõ."
+   }
+  }
+ },
+ {
+  "so": 10,
+  "capDo": "Trung",
+  "ten": "Bàng Quyên xem trận",
+  "tho": [
+   "Ngọc sẵn trong tay lại kiếm xa,",
+   "Đứng núi này trông núi khác hoa,",
+   "Mắt mờ vì bóng người thiên hạ,",
+   "Quay lại nhìn mình mới thấy nhà."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Có sẵn lợi thế nhưng lại đứng núi này trông núi nọ.",
+   "nhan": "Phòng",
+   "loiDan": "Kẻ xúi giục bỏ cái đang có."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Chỗ đang làm có đất dùng."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Đừng so người mình với người ngoài."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Giữ nguồn đang có, mặc ai rủ."
+   },
+   "Học hành": {
+    "nhanDinh": "Đừng đổi tài liệu liên tục."
+   }
+  }
+ },
+ {
+  "so": 11,
+  "capDo": "Thượng",
+  "ten": "Thư sinh tiến cử",
+  "tho": [
+   "Quý nhân chỉ lối rạng tương lai,",
+   "Mỏi gối đôi phen vẫn chẳng sai,",
+   "Tin vui gõ cửa vừa qua ngõ,",
+   "Nắm chắc thời cơ chớ để hoài."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Có người nâng đỡ đúng lúc, bận nhưng ngọt.",
+   "nhan": "Giữ thế",
+   "loiDan": "Theo sát người có kinh nghiệm."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Người tiến cử đã có, nhận việc."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Mai mối đáng tin."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Công khó được trả."
+   },
+   "Học hành": {
+    "nhanDinh": "Có thầy đúng, theo sát."
+   }
+  }
+ },
+ {
+  "so": 12,
+  "capDo": "Thượng",
+  "ten": "Võ Tòng gặp thời",
+  "tho": [
+   "Hổ dữ qua đèo gió đổi chiều,",
+   "Cơn mê tan biến chẳng còn nhiều,",
+   "Tin lành báo tới ngay trước mắt,",
+   "Một nhịp vươn mình vượt mọi đèo."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Đảo chiều vận xấu, tin vui tới nhanh.",
+   "nhan": "Giữ thế",
+   "loiDan": "Chốt cơ hội đầu tiên đến."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Tin vui công việc, nhận ngay."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Người xa có tin."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Nắm khoản đầu tiên tới."
+   },
+   "Học hành": {
+    "nhanDinh": "Điểm bật lên."
+   }
+  }
+ },
+ {
+  "so": 13,
+  "capDo": "Trung",
+  "ten": "La Thông bái soái",
+  "tho": [
+   "Gươm báu chưa ra khỏi vỏ ngà,",
+   "Tiếng lành còn đợi gió đưa xa,",
+   "Chớ đem tài mọn khoe đầu chợ,",
+   "Đúng độ rồng bay mới thật là."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Có thực lực nhưng chưa tới lúc cất nhắc.",
+   "nhan": "Tránh",
+   "loiDan": "Khoe khoang sớm, đốt cháy giai đoạn."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Chờ đúng đợt cất nhắc."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Chậm lại, đừng phô."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Chưa ép tăng thu."
+   },
+   "Học hành": {
+    "nhanDinh": "Ôn tiếp, chưa khoe."
+   }
+  }
+ },
+ {
+  "so": 14,
+  "capDo": "Trung",
+  "ten": "Tử Nha bỏ câu",
+  "tho": [
+   "Lưới mở chim bay chẳng vướng dây,",
+   "Hướng đi tự chọn giữa trời mây,",
+   "Đừng để lời bàn làm chùn bước,",
+   "Vững lái con thuyền mới tới đây."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Thoát thế cũ nhưng cần tự định hướng.",
+   "nhan": "Chốt",
+   "loiDan": "Tự chủ quyết định, tránh bị kéo lùi."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Tự quyết hướng đi."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Đừng để người ngoài quyết hộ."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Muốn lời phải có kế hoạch riêng."
+   },
+   "Học hành": {
+    "nhanDinh": "Tự chọn ngành."
+   }
+  }
+ },
+ {
+  "so": 15,
+  "capDo": "Trung",
+  "ten": "Tô Tần đắc ý",
+  "tho": [
+   "Ngựa phi đường gấp dễ sa chân,",
+   "Sóng gió dâng lên lúc nửa chừng,",
+   "Giữ chặt tâm can đừng vội ký,",
+   "Qua cơn nắng gắt mới an thân."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Đang chạy dễ gặp sự cố bất ngờ.",
+   "nhan": "Tránh",
+   "loiDan": "Đi xa, chốt hợp đồng khi nóng; phòng va chạm nhỏ."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Đừng ký lúc rối."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Đang nóng thì im."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Đề phòng khoản phát sinh."
+   },
+   "Học hành": {
+    "nhanDinh": "Đọc kỹ đề, coi chừng sai vặt."
+   }
+  }
+ },
+ {
+  "so": 16,
+  "capDo": "Trung",
+  "ten": "Thích Ca du tứ môn",
+  "tho": [
+   "Bốn cửa nhìn qua dạ rối bời,",
+   "Bóng cây hóa quỷ bởi lòng thôi,",
+   "Lắng nghe hơi thở dừng suy diễn,",
+   "Sự thật hiền hòa chẳng giống lời."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Tâm tự dọa mình nhiều hơn thực tế.",
+   "nhan": "Chốt",
+   "loiDan": "Ngừng suy diễn, xử lý từng việc nhỏ."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Xử từng việc."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Đừng tự dựng nghi ngờ."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Đếm lại số thật rồi hãy lo."
+   },
+   "Học hành": {
+    "nhanDinh": "Lo quá làm quên bài; chia nhỏ ra."
+   }
+  }
+ },
+ {
+  "so": 17,
+  "capDo": "Hạ",
+  "ten": "Tào Tháo nói dối",
+  "tho": [
+   "Mật ngọt đầu môi giấu lưỡi dao,",
+   "Tin nhầm một bước mất cơ đồ,",
+   "Giấy tờ chưa rõ đừng đặt bút,",
+   "Giữ chặt túi tiền chớ lao vào."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Có kẻ gài bẫy hoặc nói dối trắng trợn.",
+   "nhan": "Phòng",
+   "loiDan": "Lời hứa miệng, đối tác mập mờ; kiểm chứng kỹ."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Việc hứa miệng coi như chưa có."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Lời ngọt cần thời gian thử."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Đọc hợp đồng, đối chiếu con số."
+   },
+   "Học hành": {
+    "nhanDinh": "Kiểm chứng tài liệu \"trúng tủ\"."
+   }
+  }
+ },
+ {
+  "so": 18,
+  "capDo": "Thượng",
+  "ten": "Tào Quốc Cựu thành tiên",
+  "tho": [
+   "Đạo sáng soi chung chẳng ngại gì,",
+   "Gieo nhân lành quả ắt xanh rì,",
+   "Việc mình chăm chút tròn viên mãn,",
+   "Chẳng cần chen chúc giữa thị phi."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Làm đúng thì rắc rối tự tan.",
+   "nhan": "Giữ thế",
+   "loiDan": "Tập trung việc mình, tránh lo bao đồng."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Làm tròn phần việc, được thưởng."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Chuyện rắc rối tự gỡ."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Không hùn vào việc người khác."
+   },
+   "Học hành": {
+    "nhanDinh": "Lo bài mình là đạt."
+   }
+  }
+ },
+ {
+  "so": 19,
+  "capDo": "Trung",
+  "ten": "Tử Nghi phong vương",
+  "tho": [
+   "Thuyền ngược dòng sông phải gắng chèo,",
+   "Gió ngang thổi mạnh dốc cheo leo,",
+   "Giữ vững tay lái không lùi bước,",
+   "Qua khỏi ghềnh cao mới thấy đèo."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Tiến được nhưng tốn sức, có cạnh tranh ngầm.",
+   "nhan": "Chốt",
+   "loiDan": "Giữ nhịp, đừng bỏ giữa chừng."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Có người cản ngầm, lưu lại bằng chứng."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Theo đuổi phải bền."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Kiếm được nhưng tốn sức."
+   },
+   "Học hành": {
+    "nhanDinh": "Cạnh tranh gắt, giữ nhịp ôn."
+   }
+  }
+ },
+ {
+  "so": 20,
+  "capDo": "Trung",
+  "ten": "Khương Thái Công ngộ Văn Vương",
+  "tho": [
+   "Cần trúc buông lơi đợi nước về,",
+   "Chưa gặp minh quân chớ vội chê,",
+   "Bền bỉ qua ngày mưa gió cũ,",
+   "Sẽ có người hiền đón lối về."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Trước khó sau dễ, chờ người nâng đỡ.",
+   "nhan": "Tránh",
+   "loiDan": "Bán rẻ công sức vì nản chí."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Đừng nhận giá rẻ cho công mình."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Chờ được người xứng."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Không ký thỏa thuận thiệt."
+   },
+   "Học hành": {
+    "nhanDinh": "Qua đoạn bí sẽ có người chỉ."
+   }
+  }
+ },
+ {
+  "so": 21,
+  "capDo": "Thượng",
+  "ten": "Lý Đán Long Phụng phối hợp",
+  "tho": [
+   "Long Phụng hòa âm rạng sắc trời,",
+   "Đồng lòng hợp sức chẳng ai rời,",
+   "Duyên lành kết chặt nên cơ nghiệp,",
+   "Chữ tín giữ tròn lộc tới nơi."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Hợp tác và tình cảm đều đại cát.",
+   "nhan": "Giữ thế",
+   "loiDan": "Sòng phẳng tiền bạc, giữ lời hứa."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Hợp tác lớn thuận."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Đại cát, giữ lời."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Chia tiền rõ từ đầu."
+   },
+   "Học hành": {
+    "nhanDinh": "Học nhóm hợp."
+   }
+  }
+ },
+ {
+  "so": 22,
+  "capDo": "Trung",
+  "ten": "Lục Lang đắc cứu",
+  "tho": [
+   "Mưa rào tưới mát giữa cơn khô,",
+   "Thoát nạn gang tấc chớ hồ đồ,",
+   "Gốc cũ chưa lành lo sửa lại,",
+   "Đừng để tai ương lặp lại mô."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Qua được cơn ngặt trước mắt nhưng chưa bền.",
+   "nhan": "Phòng",
+   "loiDan": "Chủ quan sau khi thoát nạn, lặp lại sai lầm cũ."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Gỡ xong sự cố, đổi cách làm."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Làm hòa rồi đừng tái phạm."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Trả được nợ gấp, đừng vay tiếp."
+   },
+   "Học hành": {
+    "nhanDinh": "Đỗ sát nút thì phải vá ngay."
+   }
+  }
+ },
+ {
+  "so": 23,
+  "capDo": "Trung",
+  "ten": "Hoài Đức chiêu thân",
+  "tho": [
+   "Leo cao gió lộng dễ chao nghiêng,",
+   "Bóng sáng soi nhiều kẻ dòm nghiêng,",
+   "Lượng sức đo tài đừng cố gồng,",
+   "Giữ phần vừa vặn mới an nhiên."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Dễ bị soi mói, gồng quá sức sẽ ngã.",
+   "nhan": "Tránh",
+   "loiDan": "Ham chức danh ảo, vay mượn để giữ thể diện."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Chức to chưa chắc lợi; coi chừng bị soi."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Đừng gồng để gây ấn tượng."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Không vay để sĩ diện."
+   },
+   "Học hành": {
+    "nhanDinh": "Đừng chọn ngành vì oai."
+   }
+  }
+ },
+ {
+  "so": 24,
+  "capDo": "Hạ",
+  "ten": "Ân Giao gặp nạn",
+  "tho": [
+   "Hết gạo thiếu tiền dạ xót xa,",
+   "Càng thương người lại hại thân ta,",
+   "Giấy tờ ký kết cần tránh hẳn,",
+   "Giữ chặt tay mình mới thoát qua."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Hung rõ: thiếu hụt, làm ơn mắc oán.",
+   "nhan": "Phòng",
+   "loiDan": "Kẻ lợi dụng lòng tốt; tránh bảo lãnh, cho vay, kiện tụng."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Không nhận trách nhiệm thay."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Lòng tốt dễ bị lợi dụng."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Không bảo lãnh, không cho vay."
+   },
+   "Học hành": {
+    "nhanDinh": "Đừng làm bài hộ rồi mang lỗi."
+   }
+  }
+ },
+ {
+  "so": 25,
+  "capDo": "Trung",
+  "ten": "Diêu Năng trị thủy",
+  "tho": [
+   "Khơi thông dòng cũ mới xuôi dòng,",
+   "Ôm mãi cành khô uổng công mong,",
+   "Dứt bỏ phần hư xây lại gốc,",
+   "Lòng thanh trí sáng tự hanh thông."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Có lối thoát nếu chịu bỏ cái đã hỏng.",
+   "nhan": "Chốt",
+   "loiDan": "Cắt lỗ dứt khoát, làm lại từ nền sạch."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Dừng việc không còn lối, làm lại."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Dứt điều đã mục."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Cắt lỗ."
+   },
+   "Học hành": {
+    "nhanDinh": "Bỏ cách học hỏng."
+   }
+  }
+ },
+ {
+  "so": 26,
+  "capDo": "Trung",
+  "ten": "Chung Quỳ đắc đạo",
+  "tho": [
+   "Hào quang rực rỡ hóa mây trôi,",
+   "Chưa nắm trong tay chớ vội cười,",
+   "Tiếng vang đôi lúc không bằng thực,",
+   "Lặng lẽ vun bồi mới bền lâu."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Hư danh nhiều hơn thực lợi, dễ mừng hụt.",
+   "nhan": "Phòng",
+   "loiDan": "Khoe khoang hoặc hứa hẹn trước khi chốt xong."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Danh hơn lương; chờ quyết định bằng giấy."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Chưa chắc thì chưa công bố."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Tiền chưa về là chưa có."
+   },
+   "Học hành": {
+    "nhanDinh": "Chưa có điểm, đừng ăn mừng."
+   }
+  }
+ },
+ {
+  "so": 27,
+  "capDo": "Trung",
+  "ten": "Lưu Cơ gián chủ",
+  "tho": [
+   "Tĩnh tại như non tránh sóng gào,",
+   "Đổi chiều bừa bãi dễ lao đao,",
+   "Chờ tin xác thực rồi hẵng bước,",
+   "Giữ thế yên bình chẳng tổn hao."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Đứng yên thì ổn, đổi hướng vội thì loạn.",
+   "nhan": "Tránh",
+   "loiDan": "Tự ý sửa kế hoạch giữa đường khi thiếu dữ kiện."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Ở yên, hỏi đủ rồi đổi."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Đừng quyết vội."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Không đổi kênh đầu tư giữa chừng."
+   },
+   "Học hành": {
+    "nhanDinh": "Giữ kế hoạch ôn."
+   }
+  }
+ },
+ {
+  "so": 28,
+  "capDo": "Trung",
+  "ten": "Bao Công tầm Lý Hậu",
+  "tho": [
+   "Màn sương che khuất ánh trăng rằm,",
+   "Chưa rõ đầu đuôi chớ vộiầm,",
+   "Soi xét chứng cứ cho tường tận,",
+   "Đừng để ai lừa giữa tối tăm."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Sự thật chưa lộ hết, dễ đoán sai.",
+   "nhan": "Phòng",
+   "loiDan": "Kết luận vội, đổ lỗi; kiểm tra kỹ chứng cứ."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Thu thập đủ rồi mới nói."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Chưa trách người ta."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Kiểm lại chứng từ."
+   },
+   "Học hành": {
+    "nhanDinh": "Đọc kỹ, đề dễ gài."
+   }
+  }
+ },
+ {
+  "so": 29,
+  "capDo": "Thượng",
+  "ten": "Triệu Tử Long cứu ấu chúa",
+  "tho": [
+   "Một ngọn thương xé rách vây trùng,",
+   "Xông pha thẳng tiến chí anh hùng,",
+   "Nguy nan hóa giải thành công lớn,",
+   "Vững bước tiên phong chẳng ngại cùng."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Đánh thẳng là thắng, thoát hiểm ngoạn mục.",
+   "nhan": "Giữ thế",
+   "loiDan": "Tấn công mạnh, chớ do dự."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Cạnh tranh thì xông lên."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Bày tỏ dứt khoát."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Cơ hội rõ thì ra tay."
+   },
+   "Học hành": {
+    "nhanDinh": "Đi thi là đánh, rất sáng."
+   }
+  }
+ },
+ {
+  "so": 30,
+  "capDo": "Trung",
+  "ten": "Kì Bàn hội",
+  "tho": [
+   "Bàn cờ người khác chớ bon chen,",
+   "Lối riêng ta bước mới vững bền,",
+   "So đo hơn thiệt thêm phiền não,",
+   "Giữ nhịp tay mình khỏi rối ren."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Bắt chước người khác lúc này dễ thua.",
+   "nhan": "Tránh",
+   "loiDan": "FOMO, đầu tư theo đám đông."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Đừng sao chép đường người khác."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Đừng yêu theo phong trào."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Tránh đám đông, tránh FOMO."
+   },
+   "Học hành": {
+    "nhanDinh": "Học theo sức mình."
+   }
+  }
+ },
+ {
+  "so": 31,
+  "capDo": "Trung",
+  "ten": "Phật Ấn giải thiền",
+  "tho": [
+   "Im lặng là vàng giữa bão giông,",
+   "Càng phân bua lắm càng thêm cong,",
+   "Giữ tâm bất động nhìn mây nổi,",
+   "Sóng tự tan dần chẳng bận lòng."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Càng giải thích càng rối.",
+   "nhan": "Phòng",
+   "loiDan": "Kẻ khích bác, kéo vào tranh cãi vô ích."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Ít lời ở chỗ thị phi."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Im một nhịp."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Đừng bị khích mà xuống tiền."
+   },
+   "Học hành": {
+    "nhanDinh": "Bớt cãi, lo ôn."
+   }
+  }
+ },
+ {
+  "so": 32,
+  "capDo": "Trung",
+  "ten": "Lưu Bị cầu hiền",
+  "tho": [
+   "Ngọc ẩn trong non đợi kẻ hay,",
+   "Kiên tâm gõ cửa mới nên bày,",
+   "Đừng ham hào nhoáng bề ngoài nữa,",
+   "Chọn đúng người tài mới đổi thay."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Cần đầu tư đúng người, đúng gốc.",
+   "nhan": "Chốt",
+   "loiDan": "Kiên trì chiêu mộ/học hỏi thực chất."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Mời đúng người giỏi."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Xem thực chất, đừng xem vỏ."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Đầu tư vào tay nghề."
+   },
+   "Học hành": {
+    "nhanDinh": "Tìm đúng thầy."
+   }
+  }
+ },
+ {
+  "so": 33,
+  "capDo": "Trung",
+  "ten": "Giảo Kim giấu châu",
+  "tho": [
+   "Châu báu vùi sâu lớp cát dày,",
+   "Vướng điều thủ tục khó liền tay,",
+   "Nhẫn nại tháo từng vòng ràng buộc,",
+   "Đúng lúc khơi ra sáng rạng ngày."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Cơ hội có nhưng bị kẹt thủ tục/người cản.",
+   "nhan": "Chốt",
+   "loiDan": "Gỡ từng nút, tránh nóng nảy phá cờ."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Gỡ từng cửa."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Có người thứ ba chen, bình tĩnh."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Tiền kẹt, kiên nhẫn đòi đúng cách."
+   },
+   "Học hành": {
+    "nhanDinh": "Kiểm hồ sơ, thủ tục thi."
+   }
+  }
+ },
+ {
+  "so": 34,
+  "capDo": "Thượng",
+  "ten": "Đào Viên kết nghĩa",
+  "tho": [
+   "Nghĩa nặng tình sâu tựa núi non,",
+   "Chung tay gánh vác chẳng sờn lòng,",
+   "Trên dưới đồng tâm nên đại sự,",
+   "Lộc tài sum họp phúc đơm bông."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Tình duyên và hợp tác đều thuận.",
+   "nhan": "Giữ thế",
+   "loiDan": "Trân trọng, chia sẻ công bằng."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Cộng sự tin được."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Thuận đôi lứa."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Hùn hạp chia công bằng."
+   },
+   "Học hành": {
+    "nhanDinh": "Học cặp rất lên."
+   }
+  }
+ },
+ {
+  "so": 35,
+  "capDo": "Trung",
+  "ten": "Đường Tăng thỉnh kinh",
+  "tho": [
+   "Vạn dặm gian nan mới tới bờ,",
+   "Không qua thử thách khó nên thơ,",
+   "Bền gan từng bước không lùi lại,",
+   "Quả ngọt ngày sau chẳng hững hờ."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Đường dài mới có quả, không ăn xổi được.",
+   "nhan": "Tránh",
+   "loiDan": "Nóng ruột tìm đường tắt."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Việc nặng, quả về sau."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Đường xa, cần bền lòng."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Không giàu nhanh."
+   },
+   "Học hành": {
+    "nhanDinh": "Chăm lâu mới đỗ."
+   }
+  }
+ },
+ {
+  "so": 36,
+  "capDo": "Thượng",
+  "ten": "Tương Như hoàn bích",
+  "tho": [
+   "Rời chốn tù túng mở chân trời,",
+   "Trí sáng tâm ngay chẳng lạc lời,",
+   "Giữ vững bản lĩnh qua cửa ải,",
+   "Thành công rực rỡ rạng muôn nơi."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Bước ra thử thách mới dễ gặp vận lớn.",
+   "nhan": "Giữ thế",
+   "loiDan": "Quyết đoán, giữ nguyên tắc."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Nhận thử thách mới."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Bước ra gặp người mới."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Lộc ở hướng mới, giữ nguyên tắc."
+   },
+   "Học hành": {
+    "nhanDinh": "Dám thử môn khó."
+   }
+  }
+ },
+ {
+  "so": 37,
+  "capDo": "Hạ",
+  "ten": "Lý Tịnh quy sơn",
+  "tho": [
+   "Trong nhà nổi sóng dạ bâng khuâng,",
+   "Lời qua tiếng lại hóa xa gần,",
+   "Dẹp bớt tranh đua lo giữ sức,",
+   "Bão qua mới tính chuyện xa dần."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Dễ lục đục nội bộ, giảm sút sức lực.",
+   "nhan": "Phòng",
+   "loiDan": "Cãi vã trong nhà/đội nhóm; ưu tiên hòa khí."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Đội nhóm dễ lục đục, đừng châm thêm."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Nhịn cãi trong nhà."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Đừng để tiền thành cớ tranh chấp."
+   },
+   "Học hành": {
+    "nhanDinh": "Mệt thì điểm tụt, giữ sức."
+   }
+  }
+ },
+ {
+  "so": 38,
+  "capDo": "Hạ",
+  "ten": "Hà Văn Tú gặp nạn",
+  "tho": [
+   "Oan khuất vây quanh khó tỏ bày,",
+   "Lời đàm tiếu đến bất ngờ thay,",
+   "Kín miệng giữ mình qua cửa dữ,",
+   "Đừng đem tâm sự gửi cho ai."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Dễ bị hiểu lầm, đâm sau lưng.",
+   "nhan": "Phòng",
+   "loiDan": "Người hay soi mói nơi làm việc; hạn chế chia sẻ riêng."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Phòng kẻ soi mói, giữ bằng chứng."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Đừng kể chuyện riêng cho người hay mách."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Giấy tờ tiền bạc giữ kỹ."
+   },
+   "Học hành": {
+    "nhanDinh": "Coi chừng bị vạ lây gian lận."
+   }
+  }
+ },
+ {
+  "so": 39,
+  "capDo": "Hạ",
+  "ten": "Khương Nữ tìm chồng",
+  "tho": [
+   "Mong mãi bóng người tựa khói sương,",
+   "Càng níu càng đau rã đoạn trường,",
+   "Biết buông đúng lúc là tự cứu,",
+   "Khép cửa cũ rồi mở nẻo thương."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Kỳ vọng sai chỗ chỉ thêm hao mòn.",
+   "nhan": "Tránh",
+   "loiDan": "Cố cứu mối/việc đã hết cửa."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Đừng bám dự án đã hết cửa."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Buông."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Không rót thêm vào chỗ đã mất."
+   },
+   "Học hành": {
+    "nhanDinh": "Đổi mục tiêu không còn hợp."
+   }
+  }
+ },
+ {
+  "so": 40,
+  "capDo": "Trung",
+  "ten": "Võ Tắc Thiên lên ngôi",
+  "tho": [
+   "Ngôi cao gió lớn lạnh đôi vai,",
+   "Tiếng khen tiếng chê lẫn dặm dài,",
+   "Lắng nghe mới giữ được ngôi báu,",
+   "Độc đoán một mình dễ gặp tai."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Lên vị thế nhưng áp lực và thị phi lớn.",
+   "nhan": "Phòng",
+   "loiDan": "Cái tôi độc đoán làm mất đồng"
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Lên vị trí thì bớt độc đoán, thị phi nhiều."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Đừng áp đặt người thương."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Có quyền chi vẫn nên hỏi ý người cùng làm."
+   },
+   "Học hành": {
+    "nhanDinh": "Điểm cao kèm áp lực, nghe góp ý."
+   }
+  }
+ },
+ {
+  "so": 41,
+  "capDo": "Trung",
+  "ten": "Đổng Trác nhận Lữ Bố",
+  "tho": [
+   "Mời hổ vào nhà rước họa thân,",
+   "Lời êm tiếng ngọt giấu mưu thâm,",
+   "Chìa khóa trao tay đừng vội vã,",
+   "Rõ lòng người mới tính xa gần."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Dễ nhận nhầm người, tin nhầm đối tác.",
+   "nhan": "Phòng",
+   "loiDan": "Kẻ nịnh bợ, nhiệt tình bất thường vì lợi; không giao tiền hay quyền kiểm soát."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Đừng tin đối tác quá vồ vập."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Nhiệt tình bất thường thì chậm lại."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Không giao thẻ, quyền giữ tiền."
+   },
+   "Học hành": {
+    "nhanDinh": "Chọn bạn học kỹ."
+   }
+  }
+ },
+ {
+  "so": 42,
+  "capDo": "Thượng",
+  "ten": "Mục Liên cứu mẹ",
+  "tho": [
+   "Một dạ hiếu trung thấu cửu trùng,",
+   "U sầu tan biến hết mịt mùng,",
+   "Thân tâm an ổn nhờ công đức,",
+   "Phúc lộc dâng đầy khắp cõi chung."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Lòng thành mở đường, bệnh và rối ren đều nhẹ đi.",
+   "nhan": "Giữ thế",
+   "loiDan": "Giữ tâm ngay thẳng, làm việc thiện."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Nút thắt được gỡ."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Nhà cửa êm lại."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Khoản kẹt có lối."
+   },
+   "Học hành": {
+    "nhanDinh": "Bền lòng sẽ qua môn khó."
+   }
+  }
+ },
+ {
+  "so": 43,
+  "capDo": "Thượng",
+  "ten": "Hành Giả đắc đạo",
+  "tho": [
+   "Gậy thần chỉ lối dẹp chông gai,",
+   "Thuận cả thiên thời lẫn nhân tài,",
+   "Chớ khinh việc nhỏ khi đang thắng,",
+   "Rạng rỡ công danh chẳng lạc loài."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Làm gì cũng trơn tru, có đà bứt phá.",
+   "nhan": "Giữ thế",
+   "loiDan": "Không chủ quan, rà soát kỹ chi tiết nhỏ."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Trơn tru, chớ kiêu."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Thuận, đừng hờ hững."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Vào đều, giữ sổ."
+   },
+   "Học hành": {
+    "nhanDinh": "Đà tốt, soát lỗi nhỏ."
+   }
+  }
+ },
+ {
+  "so": 44,
+  "capDo": "Trung",
+  "ten": "Khương Duy đấu Đặng Ngải",
+  "tho": [
+   "Hai ngọn giáo kề khó phân hơn,",
+   "Cố đánh tất tay dễ đứt cơn,",
+   "Chia phần đàm phán còn giữ thế,",
+   "Lùi một nhịp cờ tránh thiệt hơn."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Thế giằng co ngang sức, ép quá dễ gãy.",
+   "nhan": "Chốt",
+   "loiDan": "Đàm phán hoặc chia phần, tránh đánh tất tay."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Thương lượng hơn đối đầu."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Mỗi bên nhường một phần."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Chia phần, không tất tay."
+   },
+   "Học hành": {
+    "nhanDinh": "Đối thủ ngang sức, luyện điểm mạnh."
+   }
+  }
+ },
+ {
+  "so": 45,
+  "capDo": "Thượng",
+  "ten": "Nhân Tông nhận mẹ",
+  "tho": [
+   "Mây đen tan hết lộ vầng dương,",
+   "Công cũ được ghi chẳng uổng trường,",
+   "Thắng thế giữ lòng cho độ lượng,",
+   "Đường dài rộng mở rạng quê hương."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Nỗi oan được gỡ, công sức được ghi nhận.",
+   "nhan": "Giữ thế",
+   "loiDan": "Bình tĩnh khi thắng, không trả đũa nhỏ nhen."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Được minh oan, ghi công."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Hiểu lầm được giải."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Đòi được phần đáng được."
+   },
+   "Học hành": {
+    "nhanDinh": "Công học được chấm đúng."
+   }
+  }
+ },
+ {
+  "so": 46,
+  "capDo": "Trung",
+  "ten": "Vị Thủy điếu ngư",
+  "tho": [
+   "Cần buông mặt nước đợi con kình,",
+   "Vội vã khua chân nước hóa đục,",
+   "Chưa rõ thời cơ đừng rót vốn,",
+   "Giữ tâm thanh thản chờ ngày rực."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Chưa tới lúc ăn, ép cũng không ra.",
+   "nhan": "Tránh",
+   "loiDan": "Thúc ép người khác, rót tiền khi thị trường chưa rõ."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Đừng giục sếp."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Đừng ép trả lời."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Chưa rót tiền."
+   },
+   "Học hành": {
+    "nhanDinh": "Chưa tới kỳ bứt, ôn tiếp."
+   }
+  }
+ },
+ {
+  "so": 47,
+  "capDo": "Thượng",
+  "ten": "Lương Hạo đại khoa",
+  "tho": [
+   "Bút hoa điểm mực rạng tên vàng,",
+   "Cửa lớn rộng mở đón vinh quang,",
+   "Giữ nhịp tập trung tới phút chót,",
+   "Thành tựu vang xa khắp thế gian."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Thi cử, thăng chức, ra mắt đều cực sáng.",
+   "nhan": "Giữ thế",
+   "loiDan": "Dồn lực hoàn tất đến cùng."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Thăng chức, ra mắt đều hợp."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Tin vui công khai."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Lộc theo thành tích."
+   },
+   "Học hành": {
+    "nhanDinh": "Thi lớn rất sáng."
+   }
+  }
+ },
+ {
+  "so": 48,
+  "capDo": "Trung",
+  "ten": "Hàn Tín đăng đàn",
+  "tho": [
+   "Ngọc chưa mài giũa vẫn nằm sâu,",
+   "Chờ đúng minh quân mới ngẩng đầu,",
+   "Đừng để lời chê làm nhụt chí,",
+   "Tích lực âm thầm đợi mai sau."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Có tài nhưng chưa đúng bệ phóng.",
+   "nhan": "Tránh",
+   "loiDan": "Tự ti, bỏ ngang vì lời chê bai."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Chờ đúng người dùng."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Đừng tự hạ mình."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Chưa lớn, tích dần."
+   },
+   "Học hành": {
+    "nhanDinh": "Bị chê vẫn học."
+   }
+  }
+ },
+ {
+  "so": 49,
+  "capDo": "Hạ",
+  "ten": "Vương Tường cầu lý",
+  "tho": [
+   "Băng tuyết phủ đường bước khó khăn,",
+   "Công nhiều lộc ít dạ băn khoăn,",
+   "Cắt ngay khoản lỗ đừng gồng tiếp,",
+   "Giữ sức bền gan đợi nắng xuân."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Hao sức nhiều mà thu ít, dễ xuống sức.",
+   "nhan": "Phòng",
+   "loiDan": "Chi tiêu lặt vặt, kiệt sức; siết ngân sách ngay."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Làm nhiều hưởng ít, đừng nhận thêm."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Đang nguội, đừng gắng ép."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Siết từng khoản lặt vặt."
+   },
+   "Học hành": {
+    "nhanDinh": "Kiệt sức học không vào, ngủ đủ."
+   }
+  }
+ },
+ {
+  "so": 50,
+  "capDo": "Trung",
+  "ten": "Đào Chu Công quy ẩn",
+  "tho": [
+   "Đỉnh cao biết dừng mới giữ danh,",
+   "Tham thêm một bước dễ tan tành,",
+   "Thu về quả chín lo an hưởng,",
+   "Chớ để lòng tham phá thế lành."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Biết dừng đúng lúc mới giữ được tiền.",
+   "nhan": "Phòng",
+   "loiDan": "Lòng tham gỡ thêm, cố đấm ăn xôi sau khi đã có lời."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Biết lúc rút."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Đừng đòi hỏi thêm mãi."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Chốt lời, ngừng tham."
+   },
+   "Học hành": {
+    "nhanDinh": "Ôn đủ thì nghỉ."
+   }
+  }
+ },
+ {
+  "so": 51,
+  "capDo": "Thượng",
+  "ten": "Khổng Minh nhập Xuyên",
+  "tho": [
+   "Mở cõi phương xa thế đã thành,",
+   "Mưu sâu bước chắc chẳng chênh vênh,",
+   "Lên cờ rõ ràng rồi ra trận,",
+   "Danh lợi song toàn rạng sử xanh."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Thời cơ chín để mở rộng, đi xa càng có lợi.",
+   "nhan": "Giữ thế",
+   "loiDan": "Lên kế hoạch kỹ rồi đánh dứt khoát."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Mở rộng, đi xa đều lợi."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Chủ động tiến tới."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Đầu tư có kế hoạch thì ra tay."
+   },
+   "Học hành": {
+    "nhanDinh": "Đăng ký mục tiêu cao."
+   }
+  }
+ },
+ {
+  "so": 52,
+  "capDo": "Hạ",
+  "ten": "Thái Bạch tróc nguyệt",
+  "tho": [
+   "Với tay bắt bóng giữa hồ sâu,",
+   "Mộng lớn viển vông hóa u sầu,",
+   "Lời rủ làm giàu nghe chớ vội,",
+   "Giữ chặt đồng tiền khỏi mất mau."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Đuổi theo cái ảo, dễ mất trắng.",
+   "nhan": "Tránh",
+   "loiDan": "Tin đồn, đầu tư nóng, cờ bạc, vay mượn để đánh lớn."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Bỏ lời hứa làm giàu, làm việc thật."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Đừng yêu hình ảnh tự vẽ."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Không cờ bạc, không vay đánh lớn."
+   },
+   "Học hành": {
+    "nhanDinh": "Đừng tin đề đồn."
+   }
+  }
+ },
+ {
+  "so": 53,
+  "capDo": "Trung",
+  "ten": "Lưu Bị chiêu thân",
+  "tho": [
+   "Trống giong cờ mở có toan tính,",
+   "Chữ ký chưa soi chớ vội tin,",
+   "Ràng buộc mập mờ nên hỏi rõ,",
+   "Bình tâm giữ thế mới yên bình."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Bề ngoài rực rỡ nhưng ẩn nhiều điều kiện.",
+   "nhan": "Phòng",
+   "loiDan": "Hợp đồng mập mờ, đối tác ép tiến độ."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Soát điều khoản ràng buộc."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Xem rõ điều kiện đi kèm."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Hợp đồng mập mờ thì dừng."
+   },
+   "Học hành": {
+    "nhanDinh": "Đọc kỹ quy chế."
+   }
+  }
+ },
+ {
+  "so": 54,
+  "capDo": "Hạ",
+  "ten": "Mã Siêu truy Tào",
+  "tho": [
+   "Giận dữ mù lòa hóa sập bẫy,",
+   "Đuổi theo hơn thua mất đường ngay,",
+   "Kẻ khích đôi lời đừng mắc kế,",
+   "Nhịn một cơn đau tránh họa dày."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Hung do nóng giận và tâm lý trả đũa.",
+   "nhan": "Phòng",
+   "loiDan": "Kẻ khiêu khích; tránh va chạm pháp lý và cãi vã công khai."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Nhịn, tránh đơn kiện."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Không đôi co trên mạng."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Đừng gỡ tiền vì tức."
+   },
+   "Học hành": {
+    "nhanDinh": "Đừng cãi giám thị, bạn thi."
+   }
+  }
+ },
+ {
+  "so": 55,
+  "capDo": "Thượng",
+  "ten": "Chu Vũ Vương đăng cơ",
+  "tho": [
+   "Một lòng hợp sức dựng cơ đồ,",
+   "Thế mạnh lan xa chẳng ngại thù,",
+   "Chia phần công bằng giữ người giỏi,",
+   "Vận lớn bền lâu rạng thiên thu."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Thế áp đảo, tập thể đồng thuận.",
+   "nhan": "Giữ thế",
+   "loiDan": "Chia lợi ích minh bạch để giữ nhân sự."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Dẫn tập thể, chia công đều."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Hai nhà ủng hộ."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Cùng hưởng mới bền."
+   },
+   "Học hành": {
+    "nhanDinh": "Nhóm học đồng lòng."
+   }
+  }
+ },
+ {
+  "so": 56,
+  "capDo": "Trung",
+  "ten": "Lộc Sơn tạo phản",
+  "tho": [
+   "Lửa ngấm trong tro khó nhận ra,",
+   "Gần người thân cận chớ lơ là,",
+   "Sổ sách quyền hành cần kiểm soát,",
+   "Đừng để lòng tham hại chính ta."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Nguy cơ rạn nứt/phản trắc từ người sát bên.",
+   "nhan": "Phòng",
+   "loiDan": "Cộng sự/cấp dưới thiếu minh bạch; siết kiểm soát dữ liệu và tiền."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Phân quyền nhưng phải kiểm."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Lời nói và việc làm lệch thì xem lại."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Khóa dữ liệu, đối soát tiền."
+   },
+   "Học hành": {
+    "nhanDinh": "Tự làm, giữ tài liệu của mình."
+   }
+  }
+ },
+ {
+  "so": 57,
+  "capDo": "Trung",
+  "ten": "Đổng Trọng tìm thân",
+  "tho": [
+   "Đèn treo trước ngõ lại đi tìm,",
+   "Chuyện cũ nằm ngay ở cạnh bên,",
+   "Nói thẳng đôi lời bớt đoán mò,",
+   "Lòng thông mọi ngả tự êm đềm."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Lời giải ở gần, không cần đi xa.",
+   "nhan": "Chốt",
+   "loiDan": "Đối thoại trực tiếp, dừng suy đoán."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Cơ hội ở chỗ đang làm."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Nói chuyện trực tiếp."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Rà nguồn sẵn có."
+   },
+   "Học hành": {
+    "nhanDinh": "Hỏi ngay thầy mình."
+   }
+  }
+ },
+ {
+  "so": 58,
+  "capDo": "Hạ",
+  "ten": "Văn Vương vấn bốc",
+  "tho": [
+   "Quẻ dữ hiện lên chớ cố liều,",
+   "Mưu lớn lúc này dễ xiêu vẹo,",
+   "Dời ngày khởi sự lo giữ của,",
+   "Cẩn trọng thân tâm vượt sóng triều."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Hung rõ: kế hoạch lớn dễ gãy.",
+   "nhan": "Tránh",
+   "loiDan": "Khai trương, cưới hỏi, ký kết lớn; giữ tiền mặt và sức khỏe."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Hoãn khai trương, ký kết."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Hoãn cưới hỏi."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Giữ tiền mặt."
+   },
+   "Học hành": {
+    "nhanDinh": "Đừng chủ quan kỳ thi lớn."
+   }
+  }
+ },
+ {
+  "so": 59,
+  "capDo": "Trung",
+  "ten": "Trương Lương ẩn thế",
+  "tho": [
+   "Tiến khó lùi nan giữ thế êm,",
+   "Nép mình chờ lúc gió đổi chiều,",
+   "Người sai tự lộ sơ hở trước,",
+   "Chớ vội ra tay lúc thiếu liều."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Đang kẹt giữa hai ngả, cần thủ thế.",
+   "nhan": "Chốt",
+   "loiDan": "Thu mình quan sát, đợi thời cơ rõ ràng."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Thủ thế, quan sát."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Chưa ép ngả ngũ."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Giữ, chưa tiến chưa rút."
+   },
+   "Học hành": {
+    "nhanDinh": "Ôn lặng lẽ."
+   }
+  }
+ },
+ {
+  "so": 60,
+  "capDo": "Hạ",
+  "ten": "Xích Bích hỏa công",
+  "tho": [
+   "Ngọn lửa khinh thường bùng khắp nơi,",
+   "Sơ suất một ly mất cả đời,",
+   "Giữ lửa trong tâm đừng bốc hỏa,",
+   "Đề phòng cháy nổ lẫn tranh lời."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Họa từ chủ quan và bùng phát bất ngờ.",
+   "nhan": "Phòng",
+   "loiDan": "Bất cẩn tài sản, xung đột leo thang, rủi ro nhiệt/điện."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Sao lưu, đừng để mâu thuẫn leo thang."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Một câu nóng đốt cả mối."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Kiểm tra điện, bếp, khóa cửa, tài sản."
+   },
+   "Học hành": {
+    "nhanDinh": "Cẩu thả là mất điểm."
+   }
+  }
+ },
+ {
+  "so": 61,
+  "capDo": "Trung",
+  "ten": "Tô Tiểu Muội nan tân lang",
+  "tho": [
+   "Qua ải thử thách mới chạm duyên,",
+   "Làm ẩu đôi lời khó vẹn nguyên,",
+   "Chỉnh chu từng bước không qua loa,",
+   "Đúng chuẩn người cần mới bền lâu."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Có cửa thành nhưng đòi hỏi tiêu chuẩn cao.",
+   "nhan": "Chốt",
+   "loiDan": "Chuẩn bị kỹ, đừng làm đối phó."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Qua được vòng khó thì thành."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Phải chứng tỏ bằng việc."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Muốn lời phải tính kỹ."
+   },
+   "Học hành": {
+    "nhanDinh": "Chuẩn cao, ôn thật kỹ."
+   }
+  }
+ },
+ {
+  "so": 62,
+  "capDo": "Trung",
+  "ten": "Đường Tăng đắc nạn",
+  "tho": [
+   "Có kẻ âm thầm đỡ gánh vai,",
+   "Nhưng thân vẫn phải chịu chông gai,",
+   "Đừng than vãn trước khi tới đích,",
+   "Vượt nốt chặng này mới rạng mai."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Có quý nhân ngầm giúp nhưng vẫn vất vả.",
+   "nhan": "Tránh",
+   "loiDan": "Bỏ cuộc sớm vì mệt."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Có người giúp ngầm."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Trắc trở rồi qua."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Chậm về nhưng có."
+   },
+   "Học hành": {
+    "nhanDinh": "Mệt vẫn đi tiếp."
+   }
+  }
+ },
+ {
+  "so": 63,
+  "capDo": "Trung",
+  "ten": "Nữ Oa luyện đá",
+  "tho": [
+   "Vết nứt tự tay vá lại thôi,",
+   "Đổ lỗi cho trời chẳng đổi đời,",
+   "Sửa đúng gốc hư rồi mới bước,",
+   "Trời xanh lại sáng ở trên ngôi."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Phải tự khắc phục hậu quả cũ.",
+   "nhan": "Chốt",
+   "loiDan": "Vá gốc rễ, đừng che đậy tạm thời."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Sửa sai cũ trước."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Xin lỗi cho thật."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Trả nợ, không che."
+   },
+   "Học hành": {
+    "nhanDinh": "Vá lỗ hổng từ gốc."
+   }
+  }
+ },
+ {
+  "so": 64,
+  "capDo": "Hạ",
+  "ten": "Mã Tiền phúc thủy",
+  "tho": [
+   "Nước đổ khó gom lại chén đầy,",
+   "Cố níu càng thêm đứt gánh này,",
+   "Rút vốn dứt tình cho nhẹ nợ,",
+   "Đừng chôn thêm của giữa vũng lầy."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Hung rõ: mối/việc đã vỡ khó cứu.",
+   "nhan": "Tránh",
+   "loiDan": "Đổ thêm tiền, thời gian hay hy vọng vào thứ đã chết."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Dự án vỡ, đóng lại."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Đừng níu."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Ngừng đổ thêm tiền."
+   },
+   "Học hành": {
+    "nhanDinh": "Môn đã bỏ hẳn thì chọn hướng khác."
+   }
+  }
+ },
+ {
+  "so": 65,
+  "capDo": "Hạ",
+  "ten": "Tôn Tẫn bị hại",
+  "tho": [
+   "Bạn thân quay mũi hóa lưỡi dao,",
+   "Ghen ghét âm thầm giăng bẫy cao,",
+   "Giữ kín kế hoạch không hé miệng,",
+   "Đừng đặt niềm tin quá vội vào."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Hung nặng về tiểu nhân phản trắc.",
+   "nhan": "Phòng",
+   "loiDan": "Người thân cận/đồng nghiệp đố kỵ; kín tiếng tiền bạc và hướng đi."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Kín kế hoạch với đồng nghiệp."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Đừng kể chuyện đôi lứa cho bạn hay ghen."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Giấu kỹ số dư, mật khẩu."
+   },
+   "Học hành": {
+    "nhanDinh": "Giữ bài, đừng cho chép."
+   }
+  }
+ },
+ {
+  "so": 66,
+  "capDo": "Hạ",
+  "ten": "Bá Vương biệt Cơ",
+  "tho": [
+   "Thế cùng sức kiệt khó xoay vần,",
+   "Cố gỡ càng lún vạn phần nan,",
+   "Giữ mạng giữ vốn là thượng sách,",
+   "Đừng đem sinh mệnh đổi danh hờ."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Hung nặng: cưỡng cầu sẽ gãy lớn.",
+   "nhan": "Tránh",
+   "loiDan": "Đánh tất tay, gỡ gạc mù quáng."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Đừng cố giữ ghế bằng mọi giá."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Cưỡng cầu càng đau."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Bảo toàn vốn, không gỡ."
+   },
+   "Học hành": {
+    "nhanDinh": "Đừng liều đổi nguyện vọng."
+   }
+  }
+ },
+ {
+  "so": 67,
+  "capDo": "Thượng",
+  "ten": "Kim Tinh thí Đậu Nhi",
+  "tho": [
+   "Lòng ngay chẳng sợ bóng đêm dài,",
+   "Lời đặt điều kia khó hại ai,",
+   "Giữ vững đường đi không chệch hướng,",
+   "Trời cao tự trả lại công bằng."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Thị phi không làm đổ được nền tảng của bạn.",
+   "nhan": "Giữ thế",
+   "loiDan": "Minh bạch, làm đúng chuẩn."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Lời đồn không hạ được bạn."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Minh bạch thì tin nhau."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Tiền sạch, khỏi lo."
+   },
+   "Học hành": {
+    "nhanDinh": "Làm đúng quy chế là vững."
+   }
+  }
+ },
+ {
+  "so": 68,
+  "capDo": "Thượng",
+  "ten": "Quách Tử Nghi mừng thọ",
+  "tho": [
+   "Phúc dày nhà ấm vững như sơn,",
+   "Sức khỏe dồi dào lộc chẳng sờn,",
+   "Giữ nếp sum vầy luôn đầm ấm,",
+   "Trọn đời an lạc chẳng lo âu."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Gia đạo, sức khỏe và lộc bền đều tốt.",
+   "nhan": "Giữ thế",
+   "loiDan": "Chăm sức khỏe, giữ hòa khí."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Ổn định lâu."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Gia đạo hòa."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Lộc bền."
+   },
+   "Học hành": {
+    "nhanDinh": "Học đều, khỏe người."
+   }
+  }
+ },
+ {
+  "so": 69,
+  "capDo": "Trung",
+  "ten": "Mai Khai nhị độ",
+  "tho": [
+   "Hoa nở muộn màng vẫn tỏa hương,",
+   "Đừng nhìn người khác mà sầu vương,",
+   "Theo đúng nhịp mình không vay mượn,",
+   "Đến lúc xuân về tự rạng đường."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Chậm nhịp nhưng có hậu.",
+   "nhan": "Tránh",
+   "loiDan": "So sánh, vay nợ để chạy theo người khác."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Thăng chậm, chắc."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Duyên muộn, đừng so."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Không vay để chạy đua."
+   },
+   "Học hành": {
+    "nhanDinh": "Đỗ muộn vẫn là đỗ."
+   }
+  }
+ },
+ {
+  "so": 70,
+  "capDo": "Hạ",
+  "ten": "Lý Mật phản Đường",
+  "tho": [
+   "Đứng giữa hai phe dễ gãy đôi,",
+   "Hứa hẹn hai đầu hóa tội rồi,",
+   "Rõ lập trường đi đừng lấp lửng,",
+   "Tránh xa kẻ kéo vào vòng vây."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Dễ kẹt tranh chấp quyền lực/phe phái.",
+   "nhan": "Phòng",
+   "loiDan": "Kẻ lôi kéo đứng phe; không hứa hai mang."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Không đứng phe."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Đừng hứa hai nơi."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Không đứng giữa vụ tiền nong."
+   },
+   "Học hành": {
+    "nhanDinh": "Tránh bè nhóm trong lớp."
+   }
+  }
+ },
+ {
+  "so": 71,
+  "capDo": "Trung",
+  "ten": "Văn Quân phóng chưởng",
+  "tho": [
+   "Một vai gánh nặng quá đôi tay,",
+   "Ôm hết vào thân dễ kiệt ngày,",
+   "Chia bớt phần giao không cố giữ,",
+   "Nhẹ lòng mới giữ được đường dài."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Quá tải vì ôm đồm.",
+   "nhan": "Chốt",
+   "loiDan": "Phân quyền, từ chối việc ngoài phạm vi."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Giao bớt, từ chối bớt."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Chia việc nhà."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Đừng gánh chi phí một mình."
+   },
+   "Học hành": {
+    "nhanDinh": "Bớt ôm hoạt động ngoài."
+   }
+  }
+ },
+ {
+  "so": 72,
+  "capDo": "Hạ",
+  "ten": "Vương Doãn hiến Điêu Thuyền",
+  "tho": [
+   "Mồi ngon giăng sẵn giữa vòng mưu,",
+   "Ham lợi trước mắt dễ sa mù,",
+   "Quà cáp có điều nên từ chối,",
+   "Giữ mình thanh sạch tránh sầu tư."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Dễ bị cài bẫy qua lợi ích hoặc cảm xúc.",
+   "nhan": "Phòng",
+   "loiDan": "Lời mời gọi ưu đãi bất thường, ràng buộc ngầm."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Ưu đãi lạ là bẫy."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Đừng mờ mắt vì sắc."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Không nhận quà có điều kiện."
+   },
+   "Học hành": {
+    "nhanDinh": "Cảnh giác \"giúp\" gian lận."
+   }
+  }
+ },
+ {
+  "so": 73,
+  "capDo": "Thượng",
+  "ten": "Trần Kiều binh biến",
+  "tho": [
+   "Gió đổi bất ngờ đẩy thế lên,",
+   "Đứng mũi chịu sào giữ vững nền,",
+   "Công minh chính trực không tư lợi,",
+   "Vận lớn mở ra rạng một miền."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Đổi ngôi/bật lên nhanh nhờ thời thế.",
+   "nhan": "Giữ thế",
+   "loiDan": "Giữ tâm thế công bằng, không lạm quyền."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Được đẩy lên, dùng quyền cho công bằng."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Chuyển biến nhanh."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Thu nhập nhảy bậc."
+   },
+   "Học hành": {
+    "nhanDinh": "Bất ngờ đứng đầu."
+   }
+  }
+ },
+ {
+  "so": 74,
+  "capDo": "Hạ",
+  "ten": "Tần Quỳnh bán mã",
+  "tho": [
+   "Túi cạn đành buông vật quý thân,",
+   "Sĩ diện hão huyền thêm nợ nần,",
+   "Siết chặt chi tiêu lo giữ gốc,",
+   "Đừng vay nóng để vá bề ngoài."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Thiếu hụt dòng tiền, dễ phải bán bớt tài sản.",
+   "nhan": "Phòng",
+   "loiDan": "Vay nặng lãi, chi tiêu giữ thể diện."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Tạm nhận việc để có thu."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Đừng tiêu để lấy lòng."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Tránh vay nặng lãi."
+   },
+   "Học hành": {
+    "nhanDinh": "Thiếu thốn vẫn giữ học."
+   }
+  }
+ },
+ {
+  "so": 75,
+  "capDo": "Hạ",
+  "ten": "Ngũ Viên dạ quá Chiêu Quan",
+  "tho": [
+   "Bóng tối chập chờn bước vội vàng,",
+   "Nơm nớp lo âu khắp nẻo đường,",
+   "Chưa đủ thế lực đừng ra mặt,",
+   "Ẩn mình chờ sáng mới an toàn."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Áp lực và rủi ro cao, dễ gặp trắc trở trên đường đi.",
+   "nhan": "Tránh",
+   "loiDan": "Hành động liều, phô trương lúc yếu thế."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Lúc yếu thế đừng phô."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Chờ qua sóng."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Không mạo hiểm."
+   },
+   "Học hành": {
+    "nhanDinh": "Đi thi đi sớm, giữ mình."
+   }
+  }
+ },
+ {
+  "so": 76,
+  "capDo": "Trung",
+  "ten": "Hồng Vũ khán ngưu",
+  "tho": [
+   "Dắt trâu qua ruộng bước khoan thai,",
+   "Đất tốt âm thầm nuôi mầm xanh,",
+   "Đừng chê chậm chạp mà bỏ cuộc,",
+   "Vụ mùa sắp tới sẽ tròn vành."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Tích lũy ngầm, chưa bung ngay.",
+   "nhan": "Tránh",
+   "loiDan": "Bỏ ngang vì sốt ruột."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Đang tích vốn nghề."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Lớn lên âm thầm."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Để dành đều."
+   },
+   "Học hành": {
+    "nhanDinh": "Điểm nhích chậm, đừng bỏ."
+   }
+  }
+ },
+ {
+  "so": 77,
+  "capDo": "Trung",
+  "ten": "Suối giữa đêm",
+  "tho": [
+   "Suối giữa đêm hiện điềm,",
+   "Đường quanh chớ vội bước mau,",
+   "Đợi cơn sương tạnh, lối về sáng ra,",
+   "Lặng nhìn cho tỏ trước sau đôi bề."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Tầm nhìn bị che, bước vội dễ trượt.",
+   "nhan": "Chốt",
+   "loiDan": "Quan sát kỹ trước khi quyết, chưa rõ không xuống tiền."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Chưa rõ việc thì chưa nhận."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Đợi sương tan."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Không xuống tiền."
+   },
+   "Học hành": {
+    "nhanDinh": "Chưa hiểu đề thì đọc lại."
+   }
+  }
+ },
+ {
+  "so": 78,
+  "capDo": "Thượng",
+  "ten": "Lâm Giác cứu giá",
+  "tho": [
+   "Lội ngược dòng xiết vẫn sang bờ,",
+   "Gặp đúng tri âm hết bơ vơ,",
+   "Giữ nhịp tỉnh táo không lơi lỏng,",
+   "Thắng lợi về tay chẳng hững hờ."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Lội ngược dòng thành công, có đồng đội hợp ý.",
+   "nhan": "Giữ thế",
+   "loiDan": "Giữ tốc độ và sự tỉnh táo."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Lật ngược thế cờ cùng đồng đội."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Gặp người hợp ý."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Gỡ lại được, giữ tỉnh táo."
+   },
+   "Học hành": {
+    "nhanDinh": "Bứt tốc cuối kỳ."
+   }
+  }
+ },
+ {
+  "so": 79,
+  "capDo": "Trung",
+  "ten": "Ám độ Trần Thương",
+  "tho": [
+   "Lối cũ chắn ngang mở lối riêng,",
+   "Âm thầm tính toán mới nên duyên,",
+   "Chưa xong chớ vội khoe ra ngoài,",
+   "Đúng lúc ra tay mới vững bền."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Phải đổi cách làm mới thoát kẹt.",
+   "nhan": "Phòng",
+   "loiDan": "Lộ ý tưởng sớm cho đối thủ."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Mở lối mới, giữ kín."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Cách cũ hết tác dụng."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Tìm nguồn thu khác, đừng rêu rao."
+   },
+   "Học hành": {
+    "nhanDinh": "Đổi cách ôn."
+   }
+  }
+ },
+ {
+  "so": 80,
+  "capDo": "Thượng",
+  "ten": "Trí Viễn đầu quân",
+  "tho": [
+   "Gặp bệ phóng cao rộng cánh bay,",
+   "Danh thơm vang dội khắp tầng mây,",
+   "Nhận phần trách nhiệm không né tránh,",
+   "Sự nghiệp vươn xa rạng tháng ngày."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Có môi trường/tổ chức tốt để bứt phá.",
+   "nhan": "Giữ thế",
+   "loiDan": "Nhận việc lớn, chứng minh bằng kết quả."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Vào nơi lớn, nhận việc lớn."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Mạnh dạn tiến tới."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Lộc theo trách nhiệm."
+   },
+   "Học hành": {
+    "nhanDinh": "Trường tốt, cứ nộp."
+   }
+  }
+ },
+ {
+  "so": 81,
+  "capDo": "Thượng",
+  "ten": "Phong tống Đằng Vương",
+  "tho": [
+   "Gió thuận đẩy thuyền vượt dặm xa,",
+   "Tin vui dồn dập rạng muôn nhà,",
+   "Tận dụng nhịp này lo việc lớn,",
+   "Chẳng ngại chông gai chẳng xót xa."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Vận bật mạnh, có đà hoàn thành mục tiêu lớn.",
+   "nhan": "Giữ thế",
+   "loiDan": "Chốt việc nhanh, giữ nhịp đều."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Chốt nhanh mục tiêu lớn."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Tiến triển nhanh."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Lộc dồn dập."
+   },
+   "Học hành": {
+    "nhanDinh": "Đang đà, làm luôn đề khó."
+   }
+  }
+ },
+ {
+  "so": 82,
+  "capDo": "Trung",
+  "ten": "Hỏa thiêu Hồ Lô Cốc",
+  "tho": [
+   "Gần tới bờ cao dễ nổi giông,",
+   "Sơ suất phút chót hóa tay không,",
+   "Rà soát từng khâu không lơ đãng,",
+   "Giữ chặt thành quả mới hanh thông."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Dễ gãy ở khâu cuối do sự cố bất ngờ.",
+   "nhan": "Phòng",
+   "loiDan": "Bàn giao ẩu, thiếu kiểm tra chéo."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Kiểm khâu bàn giao."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Sát ngày hẹn đừng lơ là."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Đếm lại trước khi chốt."
+   },
+   "Học hành": {
+    "nhanDinh": "Soát bài trước khi nộp."
+   }
+  }
+ },
+ {
+  "so": 83,
+  "capDo": "Trung",
+  "ten": "Lý Uyên đăng vị",
+  "tho": [
+   "Nửa chặng vinh quang chớ vội say,",
+   "Thế còn chưa vững khó an bài,",
+   "Giữ chặt phòng thủ lo hậu sự,",
+   "Đừng để mầm tai bén rễ dài."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Mới có kết quả một nửa, chưa an toàn tuyệt đối.",
+   "nhan": "Tránh",
+   "loiDan": "Ngủ quên trên chiến thắng."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Chưa chắc ghế."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Được lòng rồi vẫn phải giữ."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Lời mới một nửa, phòng thủ."
+   },
+   "Học hành": {
+    "nhanDinh": "Đỗ vòng một, còn vòng sau."
+   }
+  }
+ },
+ {
+  "so": 84,
+  "capDo": "Hạ",
+  "ten": "Trang Tử thí thê",
+  "tho": [
+   "Thử lòng người khác rước sầu thương,",
+   "Nghi kỵ làm tan vỡ đoạn trường,",
+   "Kẻ hai mặt kia càng cần tránh,",
+   "Giữ tâm thanh bạch khỏi lầm đường."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Nghi ngờ quá mức hoặc dính người hai mặt làm hỏng chuyện.",
+   "nhan": "Phòng",
+   "loiDan": "Thử thách cực đoan; tránh xa kẻ gieo lời đồn."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Coi chừng người hai mặt."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Đừng bày phép thử lòng nhau."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Đừng gài bẫy tiền bạc."
+   },
+   "Học hành": {
+    "nhanDinh": "Đừng nghe đồn đoán đề."
+   }
+  }
+ },
+ {
+  "so": 85,
+  "capDo": "Trung",
+  "ten": "Hàn Văn Công ngộ tuyết",
+  "tho": [
+   "Tuyết phủ ngang đèo khó bước qua,",
+   "Cố đâm vào đá chỉ thêm xa,",
+   "Đợi người mở lối hay qua mùa,",
+   "Giữ sức chờ ngày nắng rạng ra."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Đường đang bị chặn, cưỡng cầu chỉ hao sức.",
+   "nhan": "Tránh",
+   "loiDan": "Húc đầu vào tường, ép tiến độ."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Đừng ép tiến độ."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Đợi qua mùa lạnh."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Vốn để yên."
+   },
+   "Học hành": {
+    "nhanDinh": "Kẹt thì chờ, đổi môn luyện."
+   }
+  }
+ },
+ {
+  "so": 86,
+  "capDo": "Thượng",
+  "ten": "Thương Lạc tam nguyên",
+  "tho": [
+   "Bảng vàng rạng rỡ chốn kinh kỳ,",
+   "Công danh thi cử thuận như ý,",
+   "Càng cao càng giữ lòng khiêm tốn,",
+   "Phúc lộc bền lâu chẳng đổi dời."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Đỉnh cao thi cử, công danh, mở cửa lớn.",
+   "nhan": "Giữ thế",
+   "loiDan": "Khiêm tốn, giữ chữ tín."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Công danh lên đỉnh."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Cầu gì dễ được."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Lộc tốt, giữ khiêm."
+   },
+   "Học hành": {
+    "nhanDinh": "Cửa đỗ cao rộng."
+   }
+  }
+ },
+ {
+  "so": 87,
+  "capDo": "Trung",
+  "ten": "Giảo Kim thám địa huyệt",
+  "tho": [
+   "Mặt nước yên bình ẩn sóng ngầm,",
+   "Đừng tin bề nổi giữa âm thầm,",
+   "Soi kỹ sổ sách cùng sức khỏe,",
+   "Rõ gốc mới bàn chuyện xa xăm."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Có rủi ro ẩn dưới lớp vỏ yên ắng.",
+   "nhan": "Chốt",
+   "loiDan": "Kiểm tra kỹ tài chính, hợp đồng, nền tảng."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Soát hợp đồng, nền móng."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Có chuyện chưa nói ra, hỏi nhẹ."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Kiểm sổ trước khi mở rộng."
+   },
+   "Học hành": {
+    "nhanDinh": "Kiểm lại phần tưởng đã chắc."
+   }
+  }
+ },
+ {
+  "so": 88,
+  "capDo": "Trung",
+  "ten": "Bàng Hồng úy hổ",
+  "tho": [
+   "Tự dọa mình run trước bóng mờ,",
+   "Đối phương chưa mạnh giống như mơ,",
+   "Nhìn thẳng sự thật không né tránh,",
+   "Vững chí ra tay hết nghi ngờ."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Sợ hãi làm mất cơ hội nhiều hơn thực lực đối thủ.",
+   "nhan": "Chốt",
+   "loiDan": "Đối mặt thẳng, bớt tự diễn biến."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Đăng ký đi, đừng né."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Nói ra lòng mình."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Đừng vì sợ mà bỏ cơ hội."
+   },
+   "Học hành": {
+    "nhanDinh": "Sợ thi hơn đề khó."
+   }
+  }
+ },
+ {
+  "so": 89,
+  "capDo": "Thượng",
+  "ten": "Dương Đế khán quỳnh hoa",
+  "tho": [
+   "Lộc đến trùng trùng rạng sắc xuân,",
+   "Danh thơm vang dội khắp xa gần,",
+   "Tiêu xài có chừng không sa đà,",
+   "Giữ nếp đoan trang mới vững bền."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Tài lộc và sự chú ý đổ về mạnh.",
+   "nhan": "Giữ thế",
+   "loiDan": "Kiểm soát chi tiêu, tránh ăn chơi quá đà."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Nổi bật, chớ sa đà."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Nhiều người chú ý, giữ chừng mực."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Tiêu có hạn mức."
+   },
+   "Học hành": {
+    "nhanDinh": "Vui vừa, giữ lịch học."
+   }
+  }
+ },
+ {
+  "so": 90,
+  "capDo": "Thượng",
+  "ten": "Vi Thuyết thăng thiên",
+  "tho": [
+   "Thoát khỏi vòng vây vút tầng cao,",
+   "Thời cơ nâng bước chẳng lao đao,",
+   "Nhớ ơn người dẫn không quên gốc,",
+   "Sự nghiệp bừng lên rạng ước ao."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Bứt phá khỏi bế tắc cũ, lên tầm mới.",
+   "nhan": "Giữ thế",
+   "loiDan": "Biết ơn người nâng đỡ, giữ tác phong."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Lên tầm mới, nhớ người nâng."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Thoát vòng luẩn quẩn."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Thu nhập đổi hẳn."
+   },
+   "Học hành": {
+    "nhanDinh": "Vượt bậc."
+   }
+  }
+ },
+ {
+  "so": 91,
+  "capDo": "Trung",
+  "ten": "Tam chiến Lữ Bố",
+  "tho": [
+   "Một mình chống đỡ khắp tứ bề,",
+   "Gồng quá đôi vai dễ tái tê,",
+   "Bỏ bớt mặt trận lo việc trọng,",
+   "Giữ sức bền lâu mới trọn bề."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Quá tải vì dàn trải quá nhiều mặt trận.",
+   "nhan": "Chốt",
+   "loiDan": "Rút bớt việc phụ, tập trung 1 mũi nhọn."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Bỏ bớt việc phụ."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Đừng để ba bề xen vào."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Gom vốn một chỗ chắc."
+   },
+   "Học hành": {
+    "nhanDinh": "Chọn một môn đánh trước."
+   }
+  }
+ },
+ {
+  "so": 92,
+  "capDo": "Thượng",
+  "ten": "Thái Công phong hầu",
+  "tho": [
+   "Dãi dầu năm tháng hái quả thơm,",
+   "Danh lợi đủ đầy chẳng héo hon,",
+   "Chia lộc cho người lo giữ phúc,",
+   "Gia phong rạng rỡ mãi vuông tròn."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Thành quả chín muồi, cả danh lẫn lợi đều vững.",
+   "nhan": "Giữ thế",
+   "loiDan": "Giữ nề nếp gia đạo, chia sẻ hợp lý."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Danh đi cùng lợi."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Đủ đầy, giữ nếp nhà."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Chia lộc cho người thân."
+   },
+   "Học hành": {
+    "nhanDinh": "Quả ngọt sau nhiều năm."
+   }
+  }
+ },
+ {
+  "so": 93,
+  "capDo": "Trung",
+  "ten": "Cao Quân Bảo chiêu thân",
+  "tho": [
+   "Cái tôi đôi bên đẩy chuyện xa,",
+   "Chuyện nhỏ hóa to bởi kiêu sa,",
+   "Nhún một câu êm không mất gì,",
+   "Hòa khí sinh tài giữ mái nhà."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Dễ mâu thuẫn vì sĩ diện và cố chấp.",
+   "nhan": "Tránh",
+   "loiDan": "Tranh hơn thua lời qua tiếng lại."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Chuyện nhỏ, đừng xé to."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Nhường lời trước."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Không tranh phần lẻ đến mất lòng."
+   },
+   "Học hành": {
+    "nhanDinh": "Đừng tự ái khi bị sửa."
+   }
+  }
+ },
+ {
+  "so": 94,
+  "capDo": "Hạ",
+  "ten": "Bá Nha toái cầm",
+  "tho": [
+   "Đàn đứt dây rồi khó nối âm,",
+   "Lệ rơi vì kẻ chẳng tri âm,",
+   "Cố níu người sai thêm hao tổn,",
+   "Dứt nợ rẽ ngang mới an tâm."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Đứt gãy hợp tác hoặc mối quan hệ tâm huyết.",
+   "nhan": "Phòng",
+   "loiDan": "Cố thuyết phục người không cùng tần số; dừng đúng lúc."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Hợp tác gãy thì rẽ hướng."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Không cùng nhịp, đừng ép."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Tách tiền bạc rõ ràng."
+   },
+   "Học hành": {
+    "nhanDinh": "Mất bạn học cũ, tự đi tiếp."
+   }
+  }
+ },
+ {
+  "so": 95,
+  "capDo": "Trung",
+  "ten": "Tào Phi xưng đế",
+  "tho": [
+   "Thắng trận nhưng lòng lắm vết thương,",
+   "Tranh giành làm nhạt nghĩa tao khang,",
+   "Đừng vì lợi nhỏ quên người cũ,",
+   "Giữ chút nhân tình mới vững đường."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Thắng nhưng hao tổn, dễ mất đồng minh.",
+   "nhan": "Phòng",
+   "loiDan": "Tham quyền đoạt lợi quá mức làm rạn nứt nội bộ."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Giữ đồng minh."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Thắng cãi mà mất người."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Lời ít mà mất nghĩa thì bỏ."
+   },
+   "Học hành": {
+    "nhanDinh": "Đừng thắng bạn bằng mọi giá."
+   }
+  }
+ },
+ {
+  "so": 96,
+  "capDo": "Thượng",
+  "ten": "Phàn Lê Huê xuất sơn",
+  "tho": [
+   "Lệnh mở cờ bay rạng núi sông,",
+   "Tài năng tỏa sáng chẳng hoài công,",
+   "Công minh quyết đoán cầm tay lái,",
+   "Sự nghiệp vươn cao mãi hanh thông."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Được công nhận trọn vẹn, hợp làm đầu tàu.",
+   "nhan": "Giữ thế",
+   "loiDan": "Dẫn dắt công bằng, dứt khoát."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Nhận vai dẫn dắt."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Chủ động, công bằng."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Quyết khoản lớn được."
+   },
+   "Học hành": {
+    "nhanDinh": "Đủ sức đứng đầu."
+   }
+  }
+ },
+ {
+  "so": 97,
+  "capDo": "Trung",
+  "ten": "Lục Xuất Kỳ Sơn",
+  "tho": [
+   "Kéo dài trận mạc mỏi quân lương,",
+   "Đánh mãi không xong dễ lỡ đường,",
+   "Đặt mốc dừng chân rồi cắt lỗ,",
+   "Đổi cách ra đòn mới tỏ tường."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Sa lầy vào việc kéo dài, kém hiệu quả.",
+   "nhan": "Chốt",
+   "loiDan": "Đặt deadline rõ ràng, việc không ra kết quả thì cắt."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Đặt hạn, cắt việc vô ích."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Dây dưa thì hỏi cho dứt."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Khoản không sinh lời thì bỏ."
+   },
+   "Học hành": {
+    "nhanDinh": "Đừng học lan man, đặt mốc."
+   }
+  }
+ },
+ {
+  "so": 98,
+  "capDo": "Hạ",
+  "ten": "Cát Bình gặp nạn",
+  "tho": [
+   "Lộ mưu bởi kẻ thiếu tin cậy,",
+   "Giao phó toàn quyền dễ đứt dây,",
+   "Kiểm soát chéo ngay không nương nhẹ,",
+   "Giữ chặt hồ sơ tránh họa đầy."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Dễ hỏng việc do tin nhầm người thực thi.",
+   "nhan": "Phòng",
+   "loiDan": "Buông lỏng kiểm soát; rà soát chéo mọi khâu quan trọng."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Kiểm chéo, không giao trọn cho một ai."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Đừng nhờ người chuyển lời."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Đừng ủy thác toàn bộ tiền."
+   },
+   "Học hành": {
+    "nhanDinh": "Tự kiểm tra, đừng cậy người."
+   }
+  }
+ },
+ {
+  "so": 99,
+  "capDo": "Hạ",
+  "ten": "Đào Viên bất thuận",
+  "tho": [
+   "Tưởng chừng cán đích lại chao nghiêng,",
+   "Sơ suất cuối cùng hóa muộn phiền,",
+   "Chuẩn bị đường lui không chủ quan,",
+   "Giữ vững tâm can vượt cửa hiền."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Rủi ro lật kèo ở phút chót.",
+   "nhan": "Tránh",
+   "loiDan": "Chủ quan trước khi ký/bàn giao; luôn có phương án dự phòng."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Chưa ký chưa xong."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Sát ngày vui càng cẩn thận."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Có quỹ dự phòng."
+   },
+   "Học hành": {
+    "nhanDinh": "Soát phiếu thi phút cuối."
+   }
+  }
+ },
+ {
+  "so": 100,
+  "capDo": "Thượng",
+  "ten": "Viên Mãn Tròn Đầy",
+  "tho": [
+   "Trăng tròn soi khắp cõi an nhiên,",
+   "Sở cầu như ý trọn nhân duyên,",
+   "Giữ tâm thanh tịnh vun công đức,",
+   "Phúc lộc miên trường mãi vững bền."
+  ],
+  "tongQuan": {
+   "nhanDinh": "Đỉnh điểm cát lành, trọn vẹn mọi mặt.",
+   "nhan": "Giữ thế",
+   "loiDan": "Biết đủ, giữ tâm sáng và làm việc thiện."
+  },
+  "luanGiai": {
+   "Bình an": {
+    "nhanDinh": ""
+   },
+   "Công danh": {
+    "nhanDinh": "Trọn vẹn, biết đủ."
+   },
+   "Tình duyên": {
+    "nhanDinh": "Như ý, giữ lòng."
+   },
+   "Tài lộc": {
+    "nhanDinh": "Đầy đủ, làm thêm điều thiện."
+   },
+   "Học hành": {
+    "nhanDinh": "Viên mãn, khiêm nhường."
+   }
+  }
+ }
+]
